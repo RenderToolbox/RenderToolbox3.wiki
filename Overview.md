@@ -2,7 +2,7 @@ RenderToolbox3 is a set of [Matlab](http://www.mathworks.com/products/matlab/) t
 
 A particular focus is on easy manipulation of surface spectral reflectances, surface materials, and illuminant spectral power distributions.  One target application for the toolbox is visual psychophysics, where often manipulating these variables is of experimental interest.
 
-[[http://rendertoolbox3.github.com/RenderToolbox3/ExampleScenes/Dragon/DragonMaterials%20%28PBRT%29.png]]
+[[http://davidbrainard.github.com/RenderToolbox3/ExampleScenes/Dragon/DragonMaterials%20%28PBRT%29.png]]
 
 _Above, the renderer PBRT rendered a dragon scene, 4 times, with the dragon's material as a variable._
 
@@ -44,7 +44,7 @@ A montage of 24 ["Color Checker"](http://www.babelcolor.com/main_level/ColorChec
 * **Rendering** Each renderer produced 24 multi-spectral data files, one for each color.
 * **Image Processing** For each renderer, the family of 24 multi-spectral data files was condensed into a single sRGB montage.
 
-[[http://davidbrainard.github.com/RenderToolbox3/ExampleScenes/Dragon/DragonColorChecker%20%28PBRT%29.png]]
+[[http://v.github.com/RenderToolbox3/ExampleScenes/Dragon/DragonColorChecker%20%28PBRT%29.png]]
 
 _Above, PBRT rendered a dragon scene, 24 times, with the dragon's color as a variable._
 
