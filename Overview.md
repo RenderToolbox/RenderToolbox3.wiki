@@ -44,7 +44,7 @@ A montage of 24 ["Color Checker"](http://www.babelcolor.com/main_level/ColorChec
 * **Rendering** Each renderer produced 24 multi-spectral data files, one for each color.
 * **Image Processing** For each renderer, the family of 24 multi-spectral data files was condensed into a single sRGB montage.
 
-[[http://v.github.com/RenderToolbox3/ExampleScenes/Dragon/DragonColorChecker%20%28PBRT%29.png]]
+[[http://rendertoolbox3.github.io/RenderToolbox3/ExampleScenes/Dragon/DragonColorChecker%20%28PBRT%29.png]]
 
 _Above, PBRT rendered a dragon scene, 24 times, with the dragon's color as a variable._
 
