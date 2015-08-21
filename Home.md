@@ -1,7 +1,5 @@
 Welcome to the RenderToolbox3 wiki!
 
-Test edit.
-
 The current version of RenderToolbox3 is [[Version 2]].
 
 #### Methods Paper
