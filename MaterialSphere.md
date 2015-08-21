@@ -1,10 +1,10 @@
 The MaterialSphere recipe renders a sphere in three different materials.
 
-[[http://davidbrainard.github.com/RenderToolbox3/ExampleScenes/MaterialSphere/MaterialSphere%20%28PBRT%29.png]]
+[[http://rendertoolbox3.github.io/RenderToolbox3/ExampleScenes/MaterialSphere/MaterialSphere%20%28PBRT%29.png]]
 
 _Above, PBRT rendered the scene._
 
-[[http://davidbrainard.github.com/RenderToolbox3/ExampleScenes/MaterialSphere/MaterialSphere%20%28Mitsuba%29.png]]
+[[http://rendertoolbox3.github.io/RenderToolbox3/ExampleScenes/MaterialSphere/MaterialSphere%20%28Mitsuba%29.png]]
 
 _Above, Mitsuba rendered the scene._
 
@@ -22,11 +22,11 @@ MaterialSphereBumps is a variant of the MaterialSphere recipe that adds bumps to
 
 The executive script `MakeMaterialSphereBumps.m` produces the variant images below.
 
-[[http://davidbrainard.github.com/RenderToolbox3/ExampleScenes/MaterialSphere/MaterialSphereBumps%20%28PBRT%29.png]]
+[[http://rendertoolbox3.github.io/RenderToolbox3/ExampleScenes/MaterialSphere/MaterialSphereBumps%20%28PBRT%29.png]]
 
 _Above, PBRT rendered the scene._
 
-[[http://davidbrainard.github.com/RenderToolbox3/ExampleScenes/MaterialSphere/MaterialSphereBumps%20%28Mitsuba%29.png]]
+[[http://rendertoolbox3.github.io/RenderToolbox3/ExampleScenes/MaterialSphere/MaterialSphereBumps%20%28Mitsuba%29.png]]
 
 _Above, Mitsuba rendered the scene._
 
@@ -35,10 +35,10 @@ MaterialSphereRemodeled is a variant of the MaterialSphere recipe that uses a [r
 
 The executive script `MakeMaterialSphereRemodeled.m` produces the variant images below.
 
-[[http://davidbrainard.github.com/RenderToolbox3/ExampleScenes/MaterialSphere/MaterialSphereRemodeled%20%28PBRT%29.png]]
+[[http://rendertoolbox3.github.io/RenderToolbox3/ExampleScenes/MaterialSphere/MaterialSphereRemodeled%20%28PBRT%29.png]]
 
 _Above, PBRT rendered the scene._
 
-[[http://davidbrainard.github.com/RenderToolbox3/ExampleScenes/MaterialSphere/MaterialSphereRemodeled%20%28Mitsuba%29.png]]
+[[http://rendertoolbox3.github.io/RenderToolbox3/ExampleScenes/MaterialSphere/MaterialSphereRemodeled%20%28Mitsuba%29.png]]
 
 _Above, Mitsuba rendered the scene._

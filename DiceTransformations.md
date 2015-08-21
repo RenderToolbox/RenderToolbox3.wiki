@@ -12,7 +12,7 @@ This option only works if you have Blender and you can re-export your own Blende
 #### Transforming Dice
 The original Dice scene shows four 6-sided dice in mid-roll.  The die closest to the camera is called `Die2` and its visible faces show 6 pips and 4 pips.
 
-[[http://davidbrainard.github.com/RenderToolbox3/ExampleScenes/Dice/Dice - reference (Mitsuba).png]]
+[[http://rendertoolbox3.github.io/RenderToolbox3/ExampleScenes/Dice/Dice - reference (Mitsuba).png]]
 
 Suppose we wanted to move `Die2` closer to the camera, and rotate it so that the face with 1 pip was visible.  One intuitive way to do this would be to apply transformations in the mappings file similar to transformations that we would have typed into Blender's user interface.  For example:
 
@@ -31,7 +31,7 @@ Instead the translation and rotation are appended _after_ the transformations in
 
 The results: the face with 1 pip is visible as we intended, but the translations went in the wrong direction causing `Die2` to collide with another die.
 
-[[http://davidbrainard.github.com/RenderToolbox3/ExampleScenes/Dice/Dice - firstTry (Mitsuba).png]]
+[[http://rendertoolbox3.github.io/RenderToolbox3/ExampleScenes/Dice/Dice - firstTry (Mitsuba).png]]
 
 To correct this, we would need to keep track of the transformed coordinate system that resulted from the exported 4x4 matrix, then think of different translations that we could apply in this coordinate system to have the intended effect.  This is certainly possible.  But it may be difficult to do on the fly and in your head.
 
@@ -45,7 +45,7 @@ Collada identity {
 
 This puts `Die2` at the origin and undoes any rotation or scale.
 
-[[http://davidbrainard.github.com/RenderToolbox3/ExampleScenes/Dice/Dice - identity (Mitsuba).png]]
+[[http://rendertoolbox3.github.io/RenderToolbox3/ExampleScenes/Dice/Dice - identity (Mitsuba).png]]
 
 Now we are free to apply intuitive transformations "from scratch", without any unexpected interactions.  For example,
 
@@ -62,7 +62,7 @@ Collada fromScratch {
 
 Translate `Die2` towards the camera by 4 x-units and -5 y-units.  Translate it up out of the floor by 2 z-units.  Rotate 20 degrees about the vertical axis, just enough to bring the face with one pip from its original unrotated direction directly towards the camera.
 
-[[http://davidbrainard.github.com/RenderToolbox3/ExampleScenes/Dice/Dice - fromScratch (Mitsuba).png]]
+[[http://rendertoolbox3.github.io/RenderToolbox3/ExampleScenes/Dice/Dice - fromScratch (Mitsuba).png]]
 
 One disadvantage of this approach is that it made us start over.  We lost any clever or careful positioning for `Die2` that was done in Blender.  But it allowed us to take control of `Die2` without having to wrestle with transformations applied in coordinate systems that are them selves transformed.
 

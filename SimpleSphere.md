@@ -1,14 +1,14 @@
 The SimpleSphere recipe compares outputs from 3 different renderers: PBRT, Mitsuba, and the [Sphere Renderer Toolbox](https://github.com/DavidBrainard/SphereRendererToolbox/wiki).  The Sphere Renderer Toolbox tests some rendering principles with a simple implementation, so it is able to validate the outputs from relatively complex renderers.
 
-[[http://davidbrainard.github.com/RenderToolbox3/ExampleScenes/SimpleSphere/SimpleSphere%20%28PBRT%29.png]]
+[[http://rendertoolbox3.github.io/RenderToolbox3/ExampleScenes/SimpleSphere/SimpleSphere%20%28PBRT%29.png]]
 
 _Above, the Sphere Renderer Toolbox rendered the scene._
 
-[[http://davidbrainard.github.com/RenderToolbox3/ExampleScenes/SimpleSphere/SimpleSphere%20%28PBRT%29.png]]
+[[http://rendertoolbox3.github.io/RenderToolbox3/ExampleScenes/SimpleSphere/SimpleSphere%20%28PBRT%29.png]]
 
 _Above, PBRT rendered the scene._
 
-[[http://davidbrainard.github.com/RenderToolbox3/ExampleScenes/SimpleSphere/SimpleSphere%20%28Mitsuba%29.png]]
+[[http://rendertoolbox3.github.io/RenderToolbox3/ExampleScenes/SimpleSphere/SimpleSphere%20%28Mitsuba%29.png]]
 
 _Above, Mitsuba rendered the scene._
 
@@ -29,7 +29,7 @@ The executive scripts `MakeMatlabSimpleSphere.m` and `MakeSimpleSphere.m` produc
 #### Figure
 The executive script `MakeSimpleSphereFigure.m` produces figure with a summary of results from the SimpleSphere renderings.
 
-[[http://davidbrainard.github.com/RenderToolbox3/ExampleScenes/SimpleSphere/SimpleSphereFigure.png]]
+[[http://rendertoolbox3.github.io/RenderToolbox3/ExampleScenes/SimpleSphere/SimpleSphereFigure.png]]
 
 6 images at the top of the figure show sRGB representations of renderer outputs: one image for each renderer, and one difference image for each pair of renderers.  The differences were computed before sRGB conversion.  The 6 images are arranged so that each difference image neighbors both of its source images.
 

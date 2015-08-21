@@ -1,10 +1,10 @@
 The CubanSphere recipe moves the camera in orbit around a cube and a sphere.  The name "Cuban Sphere" is a silly pun on the words "cube and sphere".
 
-[[http://davidbrainard.github.com/RenderToolbox3/ExampleScenes/CubanSphere/CubanSphere%20%28PBRT%29.png]]
+[[http://rendertoolbox3.github.io/RenderToolbox3/ExampleScenes/CubanSphere/CubanSphere%20%28PBRT%29.png]]
 
 _Above, PBRT rendered the scene._
 
-[[http://davidbrainard.github.com/RenderToolbox3/ExampleScenes/CubanSphere/CubanSphere%20%28Mitsuba%29.png]]
+[[http://rendertoolbox3.github.io/RenderToolbox3/ExampleScenes/CubanSphere/CubanSphere%20%28Mitsuba%29.png]]
 
 _Above, Mitsuba rendered the scene._
 
@@ -26,10 +26,10 @@ CubanSphereTextured is a variant of the CubanSphere recipe that wraps an image t
 
 The executive script `MakeCubanSphereTextured.m` produces the variant images below.
 
-[[http://davidbrainard.github.com/RenderToolbox3/ExampleScenes/CubanSphere/CubanSphere-Textured%20%28PBRT%29.png]]
+[[http://rendertoolbox3.github.io/RenderToolbox3/ExampleScenes/CubanSphere/CubanSphere-Textured%20%28PBRT%29.png]]
 
 _Above, PBRT rendered the scene._
 
-[[http://davidbrainard.github.com/RenderToolbox3/ExampleScenes/CubanSphere/CubanSphere-Textured%20%28Mitsuba%29.png]]
+[[http://rendertoolbox3.github.io/RenderToolbox3/ExampleScenes/CubanSphere/CubanSphere-Textured%20%28Mitsuba%29.png]]
 
 _Above, Mitsuba rendered the scene._

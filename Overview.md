@@ -48,7 +48,7 @@ A montage of 24 ["Color Checker"](http://www.babelcolor.com/main_level/ColorChec
 
 _Above, PBRT rendered a dragon scene, 24 times, with the dragon's color as a variable._
 
-[[http://davidbrainard.github.com/RenderToolbox3/ExampleScenes/Dragon/DragonColorChecker%20%28Mitsuba%29.png]]
+[[http://rendertoolbox3.github.io/RenderToolbox3/ExampleScenes/Dragon/DragonColorChecker%20%28Mitsuba%29.png]]
 
 _Above, Mitsuba rendered a dragon scene, 24 times, with the dragon's color as a variable._
 

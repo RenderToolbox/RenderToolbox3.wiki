@@ -1,10 +1,10 @@
 The Interreflection recipe demonstrates how renderers can control the reflection of light among scene objects, and how these reflections affect the spectrum of light that reaches the camera and perceived object color.
 
-[[http://davidbrainard.github.com/RenderToolbox3/ExampleScenes/Interreflection/Interreflection%20%28PBRT%29.png]]
+[[http://rendertoolbox3.github.io/RenderToolbox3/ExampleScenes/Interreflection/Interreflection%20%28PBRT%29.png]]
 
 _Above, PBRT rendered the scene._
 
-[[http://davidbrainard.github.com/RenderToolbox3/ExampleScenes/Interreflection/Interreflection%20%28Mitsuba%29.png]]
+[[http://rendertoolbox3.github.io/RenderToolbox3/ExampleScenes/Interreflection/Interreflection%20%28Mitsuba%29.png]]
 
 _Above, Mitsuba rendered the scene._
 
@@ -25,7 +25,7 @@ The executive script `MakeInterreflection.m` produced the images above.  It is l
 #### Figure
 The executive script `MakeInterreflectionFigure.m` produces a figure summarizing the results from the 3 Interreflection conditions.
 
-[[http://davidbrainard.github.com/RenderToolbox3/ExampleScenes/Interreflection/InterreflectionFigure.png]]
+[[http://rendertoolbox3.github.io/RenderToolbox3/ExampleScenes/Interreflection/InterreflectionFigure.png]]
 
 Renderings and data from each condition are shown in separate rows.  The bottom row shows details from each rendering, at the location of the orange or blue square.  These emphasize visually the "blueness" of the white panel in the "reference" condition.
 

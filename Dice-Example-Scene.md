@@ -5,11 +5,11 @@ This page outlines how the scene was created, and includes links to relevant Ble
 This wiki page assumes you are already somewhat familiar with Blender and RenderToolbox3.  See [[Getting Started]] for some Blender basics.  See [[MaterialSphere Example Scene]] and [[DragonColorChecker-Example-Scene]] for more about RenderToolbox3.
 
 Here is what the scene looks like, as rendered with PBRT and Mitsuba:
-[[http://davidbrainard.github.com/RenderToolbox3/ExampleScenes/Dice/Dice%20%28PBRT%29.png]]
+[[http://rendertoolbox3.github.io/RenderToolbox3/ExampleScenes/Dice/Dice%20%28PBRT%29.png]]
 
 _Above, PBRT rendered the Dice scene with the direct-lighting integrator._
 
-[[http://davidbrainard.github.com/RenderToolbox3/ExampleScenes/Dice/Dice%20%28Mitsuba%29.png]]
+[[http://rendertoolbox3.github.io/RenderToolbox3/ExampleScenes/Dice/Dice%20%28Mitsuba%29.png]]
 
 _Above, Mitsuba rendered the Dice scene with the direct-lighting integrator._
 
@@ -18,11 +18,11 @@ The Dice scene began with a model of a 6-sided die.  This video tutorial, ["How 
 
 The tutorial shows how to create a cube-shaped die with rounded edges that look good in Blender.  These rely on a Blender feature called "Subsurf modifier".  In order to export the rounded edges, you must _apply_ the modifier to the die's mesh data.  You can do this by clicking on the "Apply" button in the Subsurf dialog, as discussed in this [Blender forum](http://www.blender.org/forum/viewtopic.php?p=70226&sid=03e5b18ccdbba955ec7fda8e9359048d).
 
-[[http://davidbrainard.github.com/RenderToolbox3/ExampleScenes/Dice/Subsurf%20dialog.png]]
+[[http://rendertoolbox3.github.io/RenderToolbox3/ExampleScenes/Dice/Subsurf%20dialog.png]]
 
 At this point the modeled die will have the correct shape, but it will have boring coloring.
 
-[[http://davidbrainard.github.com/RenderToolbox3/ExampleScenes/Dice/Naked%20Die.png]]
+[[http://rendertoolbox3.github.io/RenderToolbox3/ExampleScenes/Dice/Naked%20Die.png]]
 
 #### Adding a Texture (Blender)
 You can add fancy coloring by wrapping a texture around the die model.  Texture wrapping requires you to define "UV" texture coordinates for each point on the surface of the die.  These coordinates range from 0 to 1, and indicate to horizontal and vertical locations in an image file.
@@ -41,7 +41,7 @@ The modeling tutorial above produces a die with rounded edges.  However, the sub
 
 This would result in a UV layout image like this one:
 
-[[http://davidbrainard.github.com/RenderToolbox3/ExampleScenes/Dice/Die%20UV%20layout.png]]
+[[http://rendertoolbox3.github.io/RenderToolbox3/ExampleScenes/Dice/Die%20UV%20layout.png]]
 
 Although it came from the rough-edged die, it will still work with the rounded die.  Just make sure that "Subdivied UVs" is checked in the Subsurf dialog (It should be checked by default).
 

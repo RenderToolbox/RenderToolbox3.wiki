@@ -1,10 +1,10 @@
 The Interior recipe renders a furnished room based on a Blender parent scene created by [Nextwave Multimedia](http://www.nextwavemultimedia.com/html/3dblendermodel.html).
 
-[[http://davidbrainard.github.com/RenderToolbox3/ExampleScenes/Interior/render/interior-large-path%20%28PBRT%29.png]]
+[[http://rendertoolbox3.github.io/RenderToolbox3/ExampleScenes/Interior/render/interior-large-path%20%28PBRT%29.png]]
 
 _Above, PBRT rendered the scene with the path tracing integrator._
 
-[[http://davidbrainard.github.com/RenderToolbox3/ExampleScenes/Interior/render/interior-large-path%20%28Mitsuba%29.png]]
+[[http://rendertoolbox3.github.io/RenderToolbox3/ExampleScenes/Interior/render/interior-large-path%20%28Mitsuba%29.png]]
 
 _Above, Mitsuba rendered the scene with the path tracing integrator._
 
@@ -24,6 +24,6 @@ InteriorDragon is a variant of the Interior recipe.  It includes the dragon mode
 
 The executive script `MakeInteriorDragon.m` produces the variant images below.
 
-[[http://davidbrainard.github.com/RenderToolbox3/ExampleScenes/Interior/Interior%20Dragon-path%20%28Mitsuba%29.png]]
+[[http://rendertoolbox3.github.io/RenderToolbox3/ExampleScenes/Interior/Interior%20Dragon-path%20%28Mitsuba%29.png]]
 
 _Above, Mitsuba rendered the scene with the path tracing integrator._

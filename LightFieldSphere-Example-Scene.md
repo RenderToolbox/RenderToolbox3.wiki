@@ -2,7 +2,7 @@ The LightFieldSphere recipe contains a sphere rendered under light field illumin
 
 This example was generously contributed by [Gizem Küçükoğlu](https://github.com/gzmk).
 
-[[http://davidbrainard.github.com/RenderToolbox3/ExampleScenes/LightFieldSphere/LightFieldSphere%20%28Mitsuba%29.png]]
+[[http://rendertoolbox3.github.io/RenderToolbox3/ExampleScenes/LightFieldSphere/LightFieldSphere%20%28Mitsuba%29.png]]
 
 _Above, Mitsuba rendered the scene._
 
@@ -26,6 +26,6 @@ For this "spectral" variant of the LightFieldSphere scene, the *input* file for 
 
 The executive script `MakeDragonColorChecker.m` produced the variant image below.  We changed one line of the `LightFieldSphereMappings.txt` mappings file to specify the multi-spectral light probe.
 
-[[http://davidbrainard.github.com/RenderToolbox3/ExampleScenes/LightFieldSphere/SpectralLightFieldSphere%20%28Mitsuba%29.png]]
+[[http://rendertoolbox3.github.io/RenderToolbox3/ExampleScenes/LightFieldSphere/SpectralLightFieldSphere%20%28Mitsuba%29.png]]
 
 _Above, Mitsuba rendered the scene._

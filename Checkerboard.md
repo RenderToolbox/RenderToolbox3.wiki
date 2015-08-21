@@ -1,10 +1,10 @@
 The Checkerboard recipe makes a test pattern that might be useful for calibrating viewing apparatuses.
 
-[[http://davidbrainard.github.com/RenderToolbox3/ExampleScenes/Checkerboard/Checkerboard%20%28PBRT%29.png]]
+[[http://rendertoolbox3.github.io/RenderToolbox3/ExampleScenes/Checkerboard/Checkerboard%20%28PBRT%29.png]]
 
 _Above, PBRT rendered the scene._
 
-[[http://davidbrainard.github.com/RenderToolbox3/ExampleScenes/Checkerboard/Checkerboard%20%28Mitsuba%29.png]]
+[[http://rendertoolbox3.github.io/RenderToolbox3/ExampleScenes/Checkerboard/Checkerboard%20%28Mitsuba%29.png]]
 
 _Above, Mitsuba rendered the scene._
 

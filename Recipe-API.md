@@ -7,7 +7,7 @@ The Recipe API contains several utilities that help with making new recipes, exe
 
 The Recipe API also maintains a *current recipe*, which can be accessed and modified from m-functions and plain old Matlab scripts.
 
-These utilities are outlined below.  See the Matlab `help()` output for each utility or the low level [Function Reference](http://davidbrainard.github.com/RenderToolbox3/docs/html/index.html) for details.
+These utilities are outlined below.  See the Matlab `help()` output for each utility or the low level [Function Reference](http://rendertoolbox3.github.io/RenderToolbox3/docs/html/index.html) for details.
 
 #### Making a Recipe
 To start with, you can create a new recipe using `NewRecipe()`.  This accepts as arguments all of the usual parts of a recipe, including the parent scene file, conditions file, mappings file, and executive script or scripts.  It also accepts a `hints` (as returned from `GetDefaultHints`) which holds recipe-specific configuration.

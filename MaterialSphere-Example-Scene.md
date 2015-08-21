@@ -7,11 +7,11 @@ The full recipe is located in the RenderToolbox3 repository at:
 (path-to-RenderToolbox3)/ExampleScenes/MaterialSphere/
 ```
 Here is what the final montage looks like, as rendered with PBRT and Mitsuba:
-[[http://davidbrainard.github.com/RenderToolbox3/ExampleScenes/MaterialSphere/MaterialSphere%20%28PBRT%29.png]]
+[[http://rendertoolbox3.github.io/RenderToolbox3/ExampleScenes/MaterialSphere/MaterialSphere%20%28PBRT%29.png]]
 
 _Above, PBRT rendered the MaterialSphere scene, 3 times, with the sphere material as a variable._
 
-[[http://davidbrainard.github.com/RenderToolbox3/ExampleScenes/MaterialSphere/MaterialSphere%20%28Mitsuba%29.png]]
+[[http://rendertoolbox3.github.io/RenderToolbox3/ExampleScenes/MaterialSphere/MaterialSphere%20%28Mitsuba%29.png]]
 
 _Above, Mitsuba rendered the MaterialSphere scene, 3 times, with the sphere material as a variable._
 

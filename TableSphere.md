@@ -1,10 +1,10 @@
 The TableSphere recipe compares renderings from PBRT and Mitsuba for a scene of modest complexity and realism.
 
-[[http://davidbrainard.github.com/RenderToolbox3/ExampleScenes/TableSphere/TableSphere%20%28PBRT%29.png]]
+[[http://rendertoolbox3.github.io/RenderToolbox3/ExampleScenes/TableSphere/TableSphere%20%28PBRT%29.png]]
 
 _Above, PBRT rendered the scene._
 
-[[http://davidbrainard.github.com/RenderToolbox3/ExampleScenes/TableSphere/TableSphere%20%28Mitsuba%29.png]]
+[[http://rendertoolbox3.github.io/RenderToolbox3/ExampleScenes/TableSphere/TableSphere%20%28Mitsuba%29.png]]
 
 _Above, Mitsuba rendered the scene._
 
@@ -33,7 +33,7 @@ The executive script `MakeTableSphere.m` produced the images above.  It is locat
 #### Figure
 The executive script `MakeTableSphereFigure.m` produces a figure with a summary of results from the 3 TableSphere conditions.
 
-[[http://davidbrainard.github.com/RenderToolbox3/ExampleScenes/TableSphere/TableSphereFigure.png]]
+[[http://rendertoolbox3.github.io/RenderToolbox3/ExampleScenes/TableSphere/TableSphereFigure.png]]
 
 Renderings and data from each condition are shown in separate columns.
 

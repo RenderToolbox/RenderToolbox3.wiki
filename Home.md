@@ -47,7 +47,7 @@ We are pleased to have published a [methods paper](http://jov.arvojournals.org/a
 * [[Recipe API]]
 
 #### Low-Level Function Reference
- * [Function Reference](http://davidbrainard.github.com/RenderToolbox3/docs/html/index.html)
+ * [Function Reference](http://rendertoolbox3.github.io/RenderToolbox3/docs/html/index.html)
 
 #### RenderToolbox3 team
  * [[About Us]]

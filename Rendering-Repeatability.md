@@ -11,7 +11,7 @@ Generally, each rendering and its repeated counterpart looked the same by visual
 
 The summary plot sorts these renderings using the Relative Difference metric described below.  Only the 26 renderings with the largest Relative Differences are shown.  These were the 26 "least repeatable" renderings.
 
-[[http://davidbrainard.github.com/RenderToolbox3/ExampleScenes/RepeatRendering/CompareAllExampleScenes-summary.png]]
+[[http://rendertoolbox3.github.io/RenderToolbox3/ExampleScenes/RepeatRendering/CompareAllExampleScenes-summary.png]]
 
 _Summary of the 26 "least repeatable" scenes._
 
@@ -47,19 +47,19 @@ Visual inspection of these comparison figures provides an intuitive "metric" for
 
 The 15th variant of the [[CubanSphere]] scene as rendered by Mitsuba gave the worst overall correlation between first and second renderings.
 
-[[http://davidbrainard.github.com/RenderToolbox3/ExampleScenes/RepeatRendering/mitsuba-Cuba15.png]]
+[[http://rendertoolbox3.github.io/RenderToolbox3/ExampleScenes/RepeatRendering/mitsuba-Cuba15.png]]
 
 _Above, Mitsuba rendered the 15th variant of the [[CubanSphere]] scene, twice._
 
 The 2nd variant of the [[Checkerboard]] scene as rendered by Mitsuba gave the worst relative error for a single pixel component, between first and second renderings.
 
-[[http://davidbrainard.github.com/RenderToolbox3/ExampleScenes/RepeatRendering/mitsuba-Checkerboard-002.png]]
+[[http://rendertoolbox3.github.io/RenderToolbox3/ExampleScenes/RepeatRendering/mitsuba-Checkerboard-002.png]]
 
 _Above, Mitsuba rendered the 2nd variant of the [[TableSphere]] scene, twice._
 
 This green-looking Ward model sphere from the [[SimpleSphere]] recipe was the "least repeatable" of all the PBRT renderings.  Although the first and second renderings look visually identical, there are some striped, noisy artifacts in the difference images.
 
-[[http://davidbrainard.github.com/RenderToolbox3/ExampleScenes/RepeatRendering/pbrt-materialSphereWard.png]]
+[[http://rendertoolbox3.github.io/RenderToolbox3/ExampleScenes/RepeatRendering/pbrt-materialSphereWard.png]]
 
 _Above, pbrt rendered the a green-looking Ward material sphere as part of the [[SimpleSphere]] recipe, twice._
 

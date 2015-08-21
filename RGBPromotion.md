@@ -32,7 +32,7 @@ The executive script `MakeRGBPromotionFigure.m` produces a summary of RGB promot
 (path-to-RenderToolbox3)/ExampleScenes/RGBPromotion/MakeRGBPromotionFigure.m
 ```
 
-[[http://davidbrainard.github.com/RenderToolbox3/ExampleScenes/RGBPromotion/RGBPromotionFigure.png]]
+[[http://rendertoolbox3.github.io/RenderToolbox3/ExampleScenes/RGBPromotion/RGBPromotionFigure.png]]
 
 Each row contains results for a different condition, with a different initial RGB value:
  * the "irregular" RGB has all different red, green, and blue components, and none zero or saturated.

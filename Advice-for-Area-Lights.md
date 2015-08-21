@@ -17,7 +17,7 @@ Once solution is to model area lights as a regular mesh objects.  Mesh objects s
 
 The [[Dragon]] example scene provides an example of this solution.  The Dragon parent scene specifies a square mesh object called `LightX` and a disk mesh object called `LightY`, as shown in this Blender screenshot:
 
-[[http://davidbrainard.github.com/RenderToolbox3/ExampleScenes/Dragon/Dragon-area-light.png]]
+[[http://rendertoolbox3.github.io/RenderToolbox3/ExampleScenes/Dragon/Dragon-area-light.png]]
 
 Mesh objects in Blender are made of two parts: the mesh object itself, and an underlying mesh _data_ object.  These can have different names.  In the screenshot above, they have been renamed by the user to have the same name.  For example, the selected mesh object `LightY` has an underlying mesh data object also named `LightY`.  Renaming objects like this makes it easier to match up a mesh object with its underlying mesh data object after you export your scene from Blender.
 
@@ -38,7 +38,7 @@ Finally, these generic mappings are converted to renderer-native mappings for Mi
 
 The final results is a dragon with nice, soft area lighting:
 
-[[http://davidbrainard.github.com/RenderToolbox3/ExampleScenes/Dragon/Dragon%20%28Mitsuba%29.png]]
+[[http://rendertoolbox3.github.io/RenderToolbox3/ExampleScenes/Dragon/Dragon%20%28Mitsuba%29.png]]
 
 **Note**: in this example, both area lights are planar.  But they could have been arbitrary 3D meshes because PBRT and Mitsuba can treat any shape as an area light.
 
