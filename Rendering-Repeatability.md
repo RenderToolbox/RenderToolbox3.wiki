@@ -11,7 +11,7 @@ Generally, each rendering and its repeated counterpart looked the same by visual
 
 The summary plot sorts these renderings using the Relative Difference metric described below.  Only the 26 renderings with the largest Relative Differences are shown.  These were the 26 "least repeatable" renderings.
 
-[[http://rendertoolbox3.github.io/RenderToolbox3/ExampleScenes/RepeatRendering/CompareAllExampleScenes-summary.png]]
+[[http://rendertoolbox3.github.io/RenderToolbox3/ExampleScenes/RepeatRendering/bsh-vs-dhb.png]]
 
 _Summary of the 26 "least repeatable" scenes._
 
