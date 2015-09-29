@@ -71,6 +71,8 @@ We did renderings on two machines:
    - Mitsuba 0.5.0
    - [PBRT version](https://github.com/ydnality/pbrt-v2-spectral/commit/b079ed8584259d5f74459f663fce2f481aa2dc5f)
  2. 19 September 2015
-   - an OS X desktop machine ((Matlab R2015a, [RenderToolbox3 version](https://github.com/RenderToolbox3/RenderToolbox3/commit/d43a1ea2b39c1a27211cb3a5f41c7d8811a2e99d)
+   - an OS X desktop machine
+   - Matlab R2015a
+   - [RenderToolbox3 version](https://github.com/RenderToolbox3/RenderToolbox3/commit/d43a1ea2b39c1a27211cb3a5f41c7d8811a2e99d)
    - Mitsuba 0.5.0
    - [PBRT version](https://github.com/ydnality/pbrt-v2-spectral/commit/b079ed8584259d5f74459f663fce2f481aa2dc5f)
