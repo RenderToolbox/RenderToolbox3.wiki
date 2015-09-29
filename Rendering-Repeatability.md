@@ -64,5 +64,13 @@ This demonstration included 278 other renderings that don't appear in the summar
 For this demonstration, we Rendered all of the RenderToolbox3 example scenes twice, using the `TestAllExampleScenes()` utility function.
 
 We did renderings on two machines:
- 1. 10 September 2015: an Ubuntu instance on Amazon EC2 (Matlab R2015a, [RenderToolbox3 version](https://github.com/RenderToolbox3/RenderToolbox3/commit/82f7f220ffc7622c7878371f323dfe1d61157a43), Mitsuba 0.5.0, [PBRT version](https://github.com/ydnality/pbrt-v2-spectral/commit/b079ed8584259d5f74459f663fce2f481aa2dc5f))
- 2. 19 September 2015: an OS X desktop machine ((Matlab R2015a, [RenderToolbox3 version](https://github.com/RenderToolbox3/RenderToolbox3/commit/d43a1ea2b39c1a27211cb3a5f41c7d8811a2e99d), Mitsuba 0.5.0, [PBRT version](https://github.com/ydnality/pbrt-v2-spectral/commit/b079ed8584259d5f74459f663fce2f481aa2dc5f)))
+ 1. 10 September 2015
+   - an Ubuntu instance on Amazon EC2
+   - Matlab R2015a
+   - [RenderToolbox3 version](https://github.com/RenderToolbox3/RenderToolbox3/commit/82f7f220ffc7622c7878371f323dfe1d61157a43)
+   - Mitsuba 0.5.0
+   - [PBRT version](https://github.com/ydnality/pbrt-v2-spectral/commit/b079ed8584259d5f74459f663fce2f481aa2dc5f)
+ 2. 19 September 2015
+   - an OS X desktop machine ((Matlab R2015a, [RenderToolbox3 version](https://github.com/RenderToolbox3/RenderToolbox3/commit/d43a1ea2b39c1a27211cb3a5f41c7d8811a2e99d)
+   - Mitsuba 0.5.0
+   - [PBRT version](https://github.com/ydnality/pbrt-v2-spectral/commit/b079ed8584259d5f74459f663fce2f481aa2dc5f)
