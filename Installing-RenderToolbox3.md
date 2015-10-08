@@ -141,11 +141,11 @@ MakeReadMultichannelEXR();
 ```
 This should result in a new `ReadMultichannelEXR()` mex-function.  It should also open a figure and display channel data from a test image, to verify that the function is working.
 
-**Note**: On some OS X configurations, you will need to run a Matlab patch that allows Matlab to work with newer versions of XCode.  Mathworks provides some [patching instructions](http://www.mathworks.com/support/solutions/en/data/1-FR6LXJ/).
-
-**Note**: We recommend installing OpenEXR on OS X using the Homebrew package manager.  Here are some [notes about how to do it](https://github.com/DavidBrainard/RenderToolbox3/wiki/Getting-OpenEXR-in-OS-X).
-
 **Note**: You might need to edit the `MakeReadMultichannelEXR` script with so that it points to the  OpenEXR installation location for your platform.  Most users should be fine with the defaults (/usr/local/include/OpenEXR and /usr/local/lib).
+
+**Note**: Several users have reported problems running `MakeReadMultichannelEXR` on recent versions of OS X (10.9 and later).  OS X has been making frequent changes to its C build tools, which seems to break the configuration of the Matlab build tools.  We have had some luck working around this.
+ - On OS X 10.9 and later it seems to help if you install OpenEXR using the Homebrew package manager.  Here are some [notes about how](https://github.com/DavidBrainard/RenderToolbox3/wiki/Getting-OpenEXR-in-OS-X).  We also have an outstanding [Issue about OS X 10.9](https://github.com/RenderToolbox3/RenderToolbox3/issues/25).
+ - On OS X 10.10 and later, you may have to manually modify the configuration of the Matlab build tools.  Please see our discussion in this [Issue about OS X 10.10+](https://github.com/RenderToolbox3/RenderToolbox3/issues/30).
 
 #### Checking Your Installation
 RenderToolbox3 contains a function that checks basic configuration and rendering functionality.  It's located at
