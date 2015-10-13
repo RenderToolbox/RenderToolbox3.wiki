@@ -4,3 +4,4 @@ For now, we are focused on OS X.  We may add more platforms later.
 
 # OS X
 
+[PBRT](http://color.psych.upenn.edu/rtb/downloads/pbrt.zip), and here is [Mitsuba](http://color.psych.upenn.edu/rtb/downloads/Mitsuba.zip).
