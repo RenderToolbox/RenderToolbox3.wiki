@@ -16,7 +16,7 @@ Either way, remember where you put the code.  This is your `path-to-RenderToolbo
 ##### Renderers
 RenderToolbox3 uses the physically-based renderers PBRT and Mitsuba.  These are separate open-source projects, that do not run in Matlab.
 
-If you're using OS X 10.6 or later, you can download pre-built versions of the renderers.  Here is [PBRT](http://color.psych.upenn.edu/rtb/downloads/pbrt.zip), and here is [Mitsuba](http://color.psych.upenn.edu/rtb/downloads/Mitsuba.zip).  Otherwise, see [[Building Renderers]] for more about how to build the renderers from source.
+If you're using OS X 10.6 or later, you can download our [[Pre-Built-Renderers]].  Otherwise, see [[Building Renderers]] for more about how to build the renderers from source.
 
 **Note**: RenderTooblox3 uses a customized version of PBRT called pbrt-v2-spectral, which depends on the [GSL](http://www.gnu.org/software/gsl/) framework.  You must install GSL before you can use pbrt-v2-spectral.  The easiest way to get GSL is probably to use the installer at the [Kyng Chaos Wiki](http://www.kyngchaos.com/software/frameworks).
 
