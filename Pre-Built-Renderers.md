@@ -12,5 +12,5 @@ For now, we are focused on OS X.  We may add more platforms later.
 [Mitsuba](https://www.mitsuba-renderer.org/) with 31 spectrum bands spanning 395nm-705nm:
  - http://color.psych.upenn.edu/rtb/downloads/Mitsuba.zip
 
-[Mitsuba](https://www.mitsuba-renderer.org/) RGB:
+[Mitsuba](https://www.mitsuba-renderer.org/) RGB (optional):
  - http://color.psych.upenn.edu/rtb/downloads/Mitsuba-RGB.zip
