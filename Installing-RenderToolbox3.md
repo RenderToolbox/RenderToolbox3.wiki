@@ -18,9 +18,17 @@ RenderToolbox3 uses the physically-based renderers PBRT and Mitsuba.  These are 
 
 If you're using OS X 10.6 or later, you can download our [[Pre-Built-Renderers]].  Otherwise, see [[Building Renderers]] for more about how to build the renderers from source.
 
-**Note**: RenderTooblox3 uses a customized version of PBRT called pbrt-v2-spectral, which depends on the [GSL](http://www.gnu.org/software/gsl/) framework.  You must install GSL before you can use pbrt-v2-spectral.  The easiest way to get GSL is probably to use the installer at the [Kyng Chaos Wiki](http://www.kyngchaos.com/software/frameworks).
+**Note**: RenderTooblox3 uses a customized version of PBRT called pbrt-v2-spectral, which depends on the [GSL](http://www.gnu.org/software/gsl/) framework.  You must install GSL before you can use pbrt-v2-spectral.
 
-You might also be able to install GSL using [MacPorts](http://www.macports.org/index.php), but this seems not to work for everyone.  The MacPorts command would be `sudo port install gsl`.
+On OS X the best way to get gsl is probably to use the [Homebrew](http://brew.sh/) package manager.  Once you have Homebrew installed, you should open a terminal and type
+```
+brew install gsl
+```
+
+On Linux, you should install gsl using your distribution's package manager.  For example, on Ubuntu, open a terminal and type
+```
+sudo apt-get install gsl-bin libgsl0-dev
+```
 
 You should put the renderers in locations that you will remember.  These will be your `path-to-PBRT` and `path-to-Mitsuba`.
 
@@ -127,7 +135,17 @@ mitsubaPrefs = getpref('Mitsuba')
 ##### ReadMultichannelEXR()
 RenderToolbox3 uses a custom mex-function for reading images in the [OpenEXR](http://www.openexr.com/) format.  This allows RenderToolbox3 to read multi-spectral output images from Mitsuba.
 
-You must build this function when you install RenderToolbox3.  This requires you to install the OpenEXR library, which is free and open source.  See **notes** below about installing OpenEXR and building against the library.
+You must build this function when you install RenderToolbox3.  This requires you to install the OpenEXR library, which is free and open source.
+
+On OS X the best way to get OpenEXR is probably to use the [Homebrew](http://brew.sh/) package manager.  Once you have Homebrew installed, you should open a terminal and type
+```
+brew install openexr
+```
+
+On Linux, you should install OpenExr  using your distribution's package manager.  For example, on Ubuntu, open a terminal and type
+```
+sudo apt-get install libilmbase-dev libopenexr-dev
+```
 
 RenderToolbox3 includes a Matlab script called `MakeReadMultichannelEXR`, to help with building the mex-function from source.  It's located at:
 ```
