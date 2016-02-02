@@ -5,9 +5,9 @@ Depending on your platform, you might also need to compile some things.  If you 
 #### RenderToolbox3 Matlab Code
 You can get the RenderToolbox3 Matlab code from GitHub.  Here is a static [.zip archive](https://github.com/DavidBrainard/RenderToolbox3/zipball/master) of the code.
 
-If you have the version control tool [Git](http://git-scm.com/), you can get the code and also keep it up to date.  Clone the repository here:
+If you have the version control tool [Git](http://git-scm.com/), you can get the code and also keep it up to date.  Open a terminal and type
 ```
-git@github.com:DavidBrainard/RenderToolbox3.git
+git clone https://github.com/RenderToolbox3/RenderToolbox3.git
 ```
 
 Either way, remember where you put the code.  This is your `path-to-RenderToolbox3`.
