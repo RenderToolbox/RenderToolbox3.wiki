@@ -142,7 +142,7 @@ On OS X the best way to get OpenEXR is probably to use the [Homebrew](http://bre
 brew install openexr
 ```
 
-On Linux, you should install OpenExr  using your distribution's package manager.  For example, on Ubuntu, open a terminal and type
+On Linux, you should install OpenEXR  using your distribution's package manager.  For example, on Ubuntu, open a terminal and type
 ```
 sudo apt-get install libilmbase-dev libopenexr-dev
 ```
