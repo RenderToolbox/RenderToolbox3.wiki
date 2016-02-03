@@ -27,17 +27,17 @@ The pbrt-v2-spectral source code has been modified from the [official](https://g
 
 See [[Spectrum Bands]] for more about spectrum sampling ranges.
 
-#### Get GSL
-pbrt-v2-spectral depends on the [GSL](http://www.gnu.org/software/gsl/) framework, so you must install GSL before you can build or use pbrt-v2-spectral.
+#### Get GSL and OpenEXR
+pbrt-v2-spectral depends on the [GSL](http://www.gnu.org/software/gsl/) framework and the [OpenEXR}](http://www.openexr.com/) image library.  You must install these dependencies before you can build or use pbrt-v2-spectral.
 
-On OS X the best way to get gsl is probably to use the [Homebrew](http://brew.sh/) package manager.  Once you have Homebrew installed, you should open a terminal and type
+On OS X the best way to get GSL and OpenEXR is probably to use the [Homebrew](http://brew.sh/) package manager.  Once you have Homebrew installed, you should open a terminal and type
 ```
-brew install gsl
+brew install gsl openexr
 ```
 
-On Linux, you should install gsl using your distribution's package manager.  For example, on Ubuntu, open a terminal and type
+On Linux, you should install GSL and OpenEXR using your distribution's package manager.  For example, on Ubuntu, open a terminal and type
 ```
-sudo apt-get install gsl-bin libgsl0-dev
+sudo apt-get install gsl-bin libgsl0-dev libilmbase-dev libopenexr-dev
 ```
 
 #### Build pbrt-v2-spectral
