@@ -14,12 +14,10 @@ You can also read our detailed descriptions of building renderers on one specifi
 #### Get pbrt-v2-spectral
 pbrt-v2-spectral is hosted at GitHub.  You can download the source in .zip format [here](https://github.com/ydnality/pbrt-v2-spectral/zipball/master).
 
-You can also use the version control tool [Git](http://git-scm.com/) to clone the pbrt-v2-spectral repository from here:
+You can also use the version control tool [Git](http://git-scm.com/) to clone the pbrt-v2-spectral repository from like so:
 ```
-git://github.com/ydnality/pbrt-v2-spectral.git
+git clone https://github.com/ydnality/pbrt-v2-spectral.git
 ```
-
-pbrt-v2-spectral depends on the [GSL](http://www.gnu.org/software/gsl/) framework, so you must install GSL before you can build or use pbrt-v2-spectral.  You can find an OS X installer for GSL at the [Kyng Chaos Wiki](http://www.kyngchaos.com/software/frameworks).  You can also install GSL using [MacPorts](http://www.macports.org/index.php).
 
 The pbrt-v2-spectral source code has been modified from the [official](https://github.com/mmp/pbrt-v2) PBRT source code in several ways.  These modifications directly affect RenderToolbox3:
 * It samples the spectrum in the range 395-705nm.
@@ -29,22 +27,38 @@ The pbrt-v2-spectral source code has been modified from the [official](https://g
 
 See [[Spectrum Bands]] for more about spectrum sampling ranges.
 
+#### Get GSL
+pbrt-v2-spectral depends on the [GSL](http://www.gnu.org/software/gsl/) framework, so you must install GSL before you can build or use pbrt-v2-spectral.
+
+On OS X the best way to get gsl is probably to use the [Homebrew](http://brew.sh/) package manager.  Once you have Homebrew installed, you should open a terminal and type
+```
+brew install gsl
+```
+
+On Linux, you should install gsl using your distribution's package manager.  For example, on Ubuntu, open a terminal and type
+```
+sudo apt-get install gsl-bin libgsl0-dev
+```
+
 #### Build pbrt-v2-spectral
 Once you have the source code, there are a few ways to build pbrt-v2-spectral.  `README_BUILDING.txt` describes a few, including `make`, [SCons](http://www.scons.org/) and [XCode](https://developer.apple.com/xcode/).  It is located with the source code here:
 ```
 (path-to-pbrt/pbrt-v2-spectral)/src/README_BUILDING.txt
 ```
-On OS X, the easiest way to build is with the XCode project, located in the same folder.
-```
-(path-to-pbrt/pbrt-v2-spectral)/src/pbrt.xcodeproj
-```
 
-On Linux and OS X, the `make` utility should work, but may require some system configuration.
+On OS X and Linux, the easiest way to build is with probably with the `make` tool.
 
-For example, on OS X, you may need to override the name used for the "flex" library.  By default on Linux the library is named `lfl`.  But on OS X it's named `ll`.  To build with this name on OS X use
+OS X, you may need to override the name used for the "flex" library.  By default on Linux the library is named `lfl`.  But on OS X it's named `ll`.  To build with this name on OS X use
 ```
+cd pbrt-v2-spectral/src
 make "LEXLIB=-ll"
-``` 
+```
+
+On Linux, you should be able to use plain old
+```
+cd pbrt-v2-spectral/src
+make
+```
 
 #### Output
 When you succeed in building pbrt-v2-spectral, you should end up with a `pbrt` executable in some folder such as 
