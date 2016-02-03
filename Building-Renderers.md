@@ -4,10 +4,6 @@ We have a few [[Pre-Built-Renderers]] available which you might wish to use inst
 
 Below, you can read an overview of building each renderer from source.
 
-You can also read our detailed descriptions of building renderers on one specific CentOS Linux system.  These are somewhat gory because we were building the renderers without root privileges, and the system had out of date RPM packages.
-  * [[Building PBRT on CentOS]]
-  * [[Building Mitsuba on CentOS]]
-
 ## PBRT
 [PBRT](http://www.pbrt.org/index.php) is a physically-based renderer.  By default, PBRT can't write multi-spectral outuput files, so RenderToolbox3 uses a special variation on PBRT called [pbrt-v2-spectral](https://github.com/ydnality/pbrt-v2-spectral).  Thanks to Andy Lin and others at Stanford University for making pbrt-v2-spectral available.
 
@@ -122,3 +118,8 @@ This should result in a new Mitsuba executable or app bundle.  On OS X, it would
 (path-to-mitsuba)/Mitsuba.app
 ```
 Remember this location when you go to install RenderToolbox3.
+
+## Adventures on CentOS
+If you have the nerve, you can also read our detailed descriptions of building renderers on one specific CentOS Linux system.  These are somewhat gory because we were building the renderers without root privileges, and the system had out of date RPM packages.  These steps might be useful for reference, but they are not good guides for general use:
+  * [[Building PBRT on CentOS]]
+  * [[Building Mitsuba on CentOS]]
