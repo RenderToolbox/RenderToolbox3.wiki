@@ -31,7 +31,7 @@ sudo ln -sf /usr/lib/x86_64-linux-gnu/libstdc++.so.6 /usr/local/MATLAB/R2015b/sy
 ```
 
 ## Docker group
-Add the `ubuntu` user, to the `docker` group so that we can call Docker from Matlab.
+Add the `ubuntu` user to the `docker` group so that we can call Docker from Matlab.
 ```
 sudo groupadd docker
 sudo usermod -aG docker $USER
