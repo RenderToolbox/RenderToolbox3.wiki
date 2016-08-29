@@ -60,7 +60,7 @@ fusermount -u ~/Desktop/render-toolbox-working
 
 I'm not sure why I had to explicitly export my AWS credentials, but this got it working.  Likewise, I'm not sure why we need the `--recheck-s3` flag, but this made it go.
 
-## AWS Ubuntu Instance
+## AWS Instance Config
 The following let me mount and unmount the bucket on an AWS Ubuntu instance:
 
 Assign `ecsInstanceRole` for instance, as described above.
