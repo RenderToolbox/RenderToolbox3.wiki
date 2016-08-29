@@ -61,7 +61,7 @@ fusermount -u ~/Desktop/render-toolbox-working
 
 I'm not sure why I had to explicitly export my AWS credentials, but this got it working.  Likewise, I'm not sure why we need the `--recheck-s3` flag, but this made it go.
 
-## AWS Instance Config
+## AWS Instance Config.
 The following let me mount and unmount the bucket on an AWS Ubuntu instance:
 
 Assign `ecsInstanceRole` for instance, as described above.
@@ -78,3 +78,30 @@ yas3fs s3://render-toolbox-working ~/render-toolbox-working --topic arn:aws:sns:
 
 fusermount -u ~/render-toolbox-working
 ```
+
+## AWS Instance Startup Mount
+The following let me automatically mount the bucket at AWS instance startup time.  This allowed me to save and AMI for the instance, and cause the bucket to be mounted automatically for all instances launched from that AMI.
+
+`$ cat /etc/rc.local`
+```
+#!/bin/sh -e
+#
+# rc.local
+#
+# This script is executed at the end of each multiuser runlevel.
+# Make sure that the script will "exit 0" on success or any other
+# value on error.
+#
+# In order to enable or disable this script just change the execution
+# bits.
+#
+# By default this script does nothing.
+
+# mount our S3 bucket for render toolbox stuff
+su -c "yas3fs s3://render-toolbox-working ~/render-toolbox-working --topic arn:aws:sns:us-east-1:547825153113:render-toolbox-working-topic --new-queue" - ubuntu
+
+exit 0
+
+```
+
+This is cool and handy.  However, it hard-codes the config. for one particular bucket, which might not be what we want.  It might be better to do the mount at job scheduling time, which would let us choose the bucket and config suited for a particular job.
