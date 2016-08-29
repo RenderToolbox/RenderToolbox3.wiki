@@ -7,6 +7,8 @@ I needed more disk and RAM than a `t2.micro` in order to install and build every
 
 I launched the instance with our IAM Role `ecsInstanceRole`, which is granted access to policies `AmazonSQSFullAccess`, `AmazonS3FullAccess`, and `AmazonSNSFullAccess`.  These will be useful when we want to read and write data at S3 buckets, via [yas3fs](https://github.com/danilop/yas3fs).  See [[Notes on YAS3FS Setup]].
 
+I used our security groups `default` and `all-ssh`, so that I can ssh in, and so that the instance can access our Matlab license server.
+
 ## General Dependencies
 ```
 sudo apt-get install git docker.io libboost-all-dev openexr cmake pkg-config
