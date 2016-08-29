@@ -42,7 +42,8 @@ umount ~/Desktop/render-toolbox-working/
 
 I'm not sure why `--ignore-installed` was necessary, but it got it working.
 
-## The following let me mount and unmount the bucket on my Linux notebook:
+## Linux Mint config.
+The following let me mount and unmount the bucket on my Linux Mint/Ubuntu notebook:
 ```
 sudo apt-get -y install fuse python-pip 
 sudo pip install yas3fs
