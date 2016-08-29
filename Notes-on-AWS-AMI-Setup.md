@@ -65,13 +65,40 @@ Cause local hooks to be created, so that we can edit them.
 matlab -nodisplay -r "tbUse('VirtualWorldColorConstancy');exit"
 ```
 
-Edit local hooks with local configuration.
+Edit local hooks with local configuration.  Most of the defaults are fine.  I changed the working folder to the folder that we expect to use when mounting S3 buckets.  See [[Notes on YAS3FS Setup]].
 ```
 nano ~/localToolboxHooks/RenderToolbox3.m
 ```
+```
+%% Matlab preferences for RenderToolbox3 default hints.
+myFolder = fullfile('/home', 'ubuntu', 'render-toolbox-working', 'render_toolbox');
+renderToolbox3.workingFolder = myFolder;
+```
+
+```
 nano ~/localToolboxHooks/VirtualScenes.m
 ```
+```
+% where to save recipe archives
+setpref(prefName, 'recipesFolder', ...
+    fullfile('/home', 'ubuntu', 'render-toolbox-working', 'virtual_scenes', 'recipe_archives'));
+
+% where to put the RenderToolbox3 working folder
+setpref(prefName, 'workingFolder', ...
+    fullfile('/home', 'ubuntu', 'render-toolbox-working', 'virtual_scenes', 'working'));
+```
+
+```
 nano ~/localToolboxHooks/VirtualWorldColorConstancy.m
+```
+```
+% where to save recipe archives
+setpref(prefName, 'recipesFolder', ...
+    fullfile('/home', 'ubuntu', 'render-toolbox-working', 'virtual_scenes', 'recipe_archives'));
+
+% where to put the RenderToolbox3 working folder
+setpref(prefName, 'workingFolder', ...
+    fullfile('/home', 'ubuntu', 'render-toolbox-working', 'virtual_scenes', 'working'));
 ```
 
 ## Render Test
