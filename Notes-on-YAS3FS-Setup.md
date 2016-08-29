@@ -28,3 +28,52 @@ I created a "Topic" to use for messaging between clients that want to access the
 Go to S3 console, create a bucket to share:
  - Open the bucket for Registered AWS users
  - Remember the bucket url.  Mine happened to be `s3://render-toolbox-working`
+
+## iMac config.
+The following let me mount and unmount the bucket on my iMac:
+```
+sudo pip install --ignore-installed yas3fs
+
+mkdir -p ~/Desktop/render-toolbox-working
+yas3fs s3://render-toolbox-working ~/Desktop/render-toolbox-working --topic arn:aws:sns:us-east-1:547825153113:render-toolbox-working-topic --new-queue
+
+umount ~/Desktop/render-toolbox-working/
+```
+
+I'm not sure why `--ignore-installed` was necessary, but it got it working.
+
+## The following let me mount and unmount the bucket on my Linux notebook:
+```
+sudo apt-get -y install fuse python-pip 
+sudo pip install yas3fs
+sudo sed -i'' 's/^# *user_allow_other/user_allow_other/' /etc/fuse.conf
+sudo chmod a+r /etc/fuse.conf
+
+export AWS_ACCESS_KEY_ID=???
+export AWS_SECRET_ACCESS_KEY=???
+
+mkdir ~/Desktop/render-toolbox-working
+yas3fs s3://render-toolbox-working /home/ben/Desktop/render-toolbox-working --topic arn:aws:sns:us-east-1:547825153113:render-toolbox-working-topic --new-queue --recheck-s3
+
+fusermount -u ~/Desktop/render-toolbox-working
+```
+
+I'm not sure why I had to explicitly export my AWS credentials, but this got it working.  Likewise, I'm not sure why we need the `--recheck-s3` flag, but this made it go.
+
+## AWS Ubuntu Instance
+The following let me mount and unmount the bucket on an AWS Ubuntu instance:
+
+Assign `ecsInstanceRole` for instance, as described above.
+
+```
+sudo apt-get update
+sudo apt-get -y install fuse python-pip 
+sudo pip install yas3fs
+sudo sed -i'' 's/^# *user_allow_other/user_allow_other/' /etc/fuse.conf
+sudo chmod a+r /etc/fuse.conf
+
+mkdir ~/render-toolbox-working
+yas3fs s3://render-toolbox-working ~/render-toolbox-working --topic arn:aws:sns:us-east-1:547825153113:render-toolbox-working-topic --new-queue
+
+fusermount -u ~/render-toolbox-working
+```
