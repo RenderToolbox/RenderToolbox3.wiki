@@ -1,9 +1,11 @@
-This is an informal notes page.  I am using it to keep track of configuration steps while I work towards rendering  big RenderToolbox3 jobs on AWS.
+This is an informal notes page.  I am using it to keep track of configuration steps while I work towards scheduling and running big RenderToolbox3 jobs on AWS.
 
 # AWS AMI Config
 We had an AMI with Matlab installed and configured to use a private Matlab license server.  From this API I installed what we need for RenderToolbox3.
 
 I needed more disk and RAM than a `t2.micro` in order to install and build everything.  I went with an `m4.large` and 50GB disk.  Other instance types should work, too.
+
+I launched the instance with our IAM Role `ecsInstanceRole`, which is granted access to policies `AmazonSQSFullAccess`, `AmazonS3FullAccess`, and `AmazonSNSFullAccess`.  These will be useful when we want to read and write data at S3 buckets, via [yas3fs](https://github.com/danilop/yas3fs).  See [[Notes on YAS3FS Setup]].
 
 ## General Dependencies
 ```
