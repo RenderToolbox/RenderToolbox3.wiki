@@ -61,11 +61,14 @@ matlab -nodisplay -r "userpath(fullfile(getenv('HOME'), 'MATLAB'));exit"
 Cause local hooks to be created, so that we can edit them.
 ```
 matlab -nodisplay -r "tbUse('VirtualWorldColorConstancy');exit"
+```
 
 Edit local hooks with local configuration.
 ```
 nano ~/localToolboxHooks/RenderToolbox3.m
+```
 nano ~/localToolboxHooks/VirtualScenes.m
+```
 nano ~/localToolboxHooks/VirtualWorldColorConstancy.m
 ```
 
@@ -75,4 +78,4 @@ matlab -nodisplay -r "tbUse('VirtualWorldColorConstancy');rtbTestInstallation();
 ```
 
 ## Save the AMI
-Now it should be easy to fire up an instance that can use RenderToolbox3.
+I saved an AMI for this instance.  I called it `RTB3`.  Now it should be easy to fire up an instance that can use RenderToolbox3.
