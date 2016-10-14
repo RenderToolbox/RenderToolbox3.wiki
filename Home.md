@@ -1,6 +1,8 @@
 Welcome to the RenderToolbox3 wiki!
 
-The current version of RenderToolbox3 is [[Version 2]].
+RenderToolbox3 is now deprecated in favor of RenderToolbox4.  Please consider migrating to [RenderToolbox4](https://github.com/RenderToolbox/RenderToolbox4/wiki/RenderToolbox4).
+
+This RenderToolbox3 wiki will be here for reference.  Thanks!
 
 #### Methods Paper
 We are pleased to have published a [methods paper](http://jov.arvojournals.org/article.aspx?articleid=2121666) which describes the design and usage of RenderToolbox3 (version 1.1):
